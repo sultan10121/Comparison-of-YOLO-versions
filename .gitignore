@@ -1,0 +1,21 @@
+# Virtual Environment
+comparison/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Data / results
+dataset/
+results/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Torch cache / model weights
+*.pt
+*.pth
+*.zip
